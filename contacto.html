@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="color-scheme" content="only light">
+<title>Contacto | ZMF Estudio Jurídico</title>
+<meta name="description" content="Contactá a ZMF Estudio Jurídico por WhatsApp, email o el formulario de consulta. Asesoramiento en Capital Federal y Provincia de Buenos Aires." />
+<link rel="icon" type="image/png" href="favicon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Contacto | ZMF Estudio Jurídico" />
+<meta property="og:description" content="Contactá a ZMF Estudio Jurídico por WhatsApp, email o el formulario de consulta. Asesoramiento en Capital Federal y Provincia de Buenos Aires." />
+<meta property="og:image" content="og.png" />
+<meta property="og:locale" content="es_AR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Contacto | ZMF Estudio Jurídico" />
+<meta name="twitter:description" content="Contactá a ZMF Estudio Jurídico por WhatsApp, email o el formulario de consulta. Asesoramiento en Capital Federal y Provincia de Buenos Aires." />
+<meta name="twitter:image" content="og.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ═══ BURGER ═══ -->
+<div class="burger" id="burger"><span></span><span></span><span></span></div>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div id="moverlay"></div>
+<nav id="mnav">
+  <img src="logo.png" class="mnav-logo" alt="ZMF Estudio Jurídico" />
+  <div class="mnav-divider"></div>
+  <a href="index.html">Inicio</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="areas-de-practica.html">Áreas de Práctica</a>
+  <a href="preguntas-frecuentes.html">Preguntas Frecuentes</a>
+  <a href="contacto.html" class="active">Contacto</a>
+  <a href="https://wa.me/541138296775?text=Hola%2C%20quiero%20hacer%20una%20consulta" class="mnav-cta">WhatsApp</a>
+</nav>
+
+<!-- ═══ HEADER ═══ -->
+<header id="siteHeader">
+  <div class="h-inner">
+    <a class="h-logo" href="index.html"><img src="logo.png" alt="ZMF Estudio Jurídico" /></a>
+    <nav class="desk">
+      <a href="nosotros.html">Nosotros</a>
+      <a href="areas-de-practica.html">Áreas de Práctica</a>
+      <a href="preguntas-frecuentes.html">Preguntas Frecuentes</a>
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+    <a href="https://wa.me/541138296775?text=Hola%2C%20quiero%20hacer%20una%20consulta" class="h-cta">WhatsApp</a>
+  </div>
+</header>
+
+<!-- ═══ PAGE HEADER ═══ -->
+<section class="page-header texture">
+  <div class="page-header-inner reveal">
+    <p class="eyebrow eyebrow-light">Contacto</p>
+    <h1 class="h-light">Hablemos de tu caso</h1>
+    <p class="lead-light">Contanos tu situación y te ayudamos a encontrar el camino legal más claro.</p>
+  </div>
+</section>
+
+<!-- ═══ CONTACTO ═══ -->
+<section class="contacto">
+  <div class="contacto-inner">
+    <div class="cont-heading reveal-left">
+      <p class="eyebrow eyebrow-light">Formulario</p>
+      <h2 class="h-light">Dejanos tu consulta</h2>
+      <p class="lead-light">Completá tus datos y te respondemos a la brevedad.</p>
+    </div>
+    <form class="lead-form reveal-left" action="#" method="POST">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="c-nombre">Nombre*</label>
+          <input type="text" id="c-nombre" name="nombre" placeholder="Juan Pérez" required />
+        </div>
+        <div class="form-group">
+          <label for="c-tel">Teléfono*</label>
+          <input type="tel" id="c-tel" name="telefono" placeholder="11 2345-6789" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="c-email">E-mail*</label>
+        <input type="email" id="c-email" name="email" placeholder="tu@email.com" required />
+      </div>
+      <div class="form-group">
+        <label for="c-area">Área de consulta*</label>
+        <div class="cs">
+          <select id="c-area" name="area" class="cs-native" required>
+            <option value="" selected disabled>Seleccioná un área</option>
+            <option value="Civil y Comercial">Civil y Comercial</option>
+            <option value="Laboral">Laboral</option>
+            <option value="Administrativo">Administrativo</option>
+            <option value="Inmobiliario">Inmobiliario</option>
+            <option value="Familia">Familia</option>
+            <option value="Migratorio">Migratorio</option>
+            <option value="Informes Registrales">Informes ante el Registro de la Propiedad</option>
+            <option value="Otra">Otra consulta</option>
+          </select>
+          <button type="button" class="cs-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span class="cs-label">Seleccioná un área</span>
+            <i class="ti ti-chevron-down cs-caret"></i>
+          </button>
+          <ul class="cs-list" role="listbox" hidden>
+            <li data-value="Civil y Comercial">Civil y Comercial</li>
+            <li data-value="Laboral">Laboral</li>
+            <li data-value="Administrativo">Administrativo</li>
+            <li data-value="Inmobiliario">Inmobiliario</li>
+            <li data-value="Familia">Familia</li>
+            <li data-value="Migratorio">Migratorio</li>
+            <li data-value="Informes Registrales">Informes ante el Registro de la Propiedad</li>
+            <li data-value="Otra">Otra consulta</li>
+          </ul>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="c-msg">Mensaje*</label>
+        <textarea id="c-msg" name="mensaje" placeholder="Contanos brevemente tu situación..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-ghost-dark">Enviar consulta</button>
+    </form>
+    <div class="cont-right reveal-right">
+      <div class="cont-card">
+        <h4>ZMF Estudio Jurídico</h4>
+        <a href="https://wa.me/541138296775?text=Hola%2C%20quiero%20hacer%20una%20consulta"><i class="fa-brands fa-whatsapp"></i> +54 11 3829-6775</a>
+        <a href="mailto:contacto@abogadoszmf.ar"><i class="fa-regular fa-envelope"></i> contacto@abogadoszmf.ar</a>
+        <a href="https://instagram.com/zmf.legal" target="_blank"><i class="fa-brands fa-instagram"></i> @zmf.legal</a>
+        <p class="cont-area"><i class="ti ti-map-pin"></i> Capital Federal y Provincia de Buenos Aires</p>
+      </div>
+      <div class="map-card">
+        <iframe src="https://maps.google.com/maps?q=Buenos+Aires,+Argentina&t=&z=9&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Zona de cobertura: Capital Federal y Provincia de Buenos Aires"></iframe>
+        <div class="map-tag"><i class="ti ti-map-pin"></i> Cobertura en CABA y GBA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FRANJA DE CREDENCIALES ═══ -->
+<section class="creds">
+  <div class="creds-inner">
+    <div class="cred-item reveal">
+      <i class="ti ti-users"></i>
+      <div><h4>2 Socios</h4><p>Al frente de cada caso</p></div>
+    </div>
+    <div class="cred-item reveal">
+      <i class="ti ti-scale"></i>
+      <div><h4>7 Áreas de Práctica</h4><p>Servicio jurídico integral</p></div>
+    </div>
+    <div class="cred-item reveal">
+      <i class="ti ti-map-pin"></i>
+      <div><h4>CABA y GBA</h4><p>Asesoramiento en Buenos Aires</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo.png" class="footer-logo" alt="ZMF Estudio Jurídico" />
+      <p class="footer-tagline">Compromiso legal. Resultados concretos.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="areas-de-practica.html">Áreas de Práctica</a>
+      <a href="preguntas-frecuentes.html">Preguntas Frecuentes</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <a href="https://wa.me/541138296775"><i class="fa-brands fa-whatsapp"></i> +54 11 3829-6775</a>
+      <a href="mailto:contacto@abogadoszmf.ar"><i class="fa-regular fa-envelope"></i> contacto@abogadoszmf.ar</a>
+      <a href="https://instagram.com/zmf.legal" target="_blank"><i class="fa-brands fa-instagram"></i> @zmf.legal</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 ZMF Estudio Jurídico. Todos los derechos reservados.</span>
+    <span class="footer-credit">Desarrollado por <a href="https://instagram.com/sageedev" target="_blank">@sageeDev</a></span>
+  </div>
+</footer>
+
+<a href="https://wa.me/541138296775?text=Hola%2C%20quiero%20hacer%20una%20consulta" class="wap-float"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="top-float" id="topFloat" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="main.js"></script>
+</body>
+</html>
